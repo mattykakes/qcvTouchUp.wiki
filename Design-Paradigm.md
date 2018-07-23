@@ -1,0 +1,1 @@
+This will contain implementation notes and philosophy behind the design choices for the app
